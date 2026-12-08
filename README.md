@@ -10,8 +10,8 @@
 
 | | |
 |---|---|
-| 🔗 **Live app** | [YOUR NETLIFY LINK] |
-| 🎥 **Demo video** | [YOUR VIDEO LINK] |
+| 🔗 **Live app** | https://pesanan-ilmu.netlify.app |
+| 🎥 **Demo video** | [PASTE YOUTUBE LINK] |
 | 🎨 **UI design (Figma)** | https://www.figma.com/design/3uMtER01uverKqgW8lyqF1 |
 
 <p align="center">
